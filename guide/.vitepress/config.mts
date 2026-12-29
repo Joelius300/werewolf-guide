@@ -60,6 +60,7 @@ export default withPwa(defineConfig({
             { text: "Teams", link: "/regeln/teams" },
             { text: "Rollen", link: "/regeln/rollen" },
             { text: "Varianten", link: "/regeln/varianten" },
+            { text: "Zusätzliche Regeln", link: "/regeln/extras" },
           ],
         },
       ],
